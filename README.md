@@ -100,6 +100,51 @@ He seleccionado los proyectos que mejor representan mi evolución y mi enfoque h
 | **📈 Analítica Visual** | 📊 [Urban Coffee – Google Data Studio](https://github.com/migueljerico/data-studio-dashboard-urban-coffee) | Segunda implementación del análisis de Urban Coffee utilizando Google Data Studio. Permite comparar diferentes enfoques de visualización y explotación de los mismos datos. | Google Data Studio |
 
 ---
+### 🗂️ Todos mis repositorios, organizados
+
+Índice completo de mis repositorios por categorías. Las descripciones de cada repo dejan constancia de que fueron documentados con mi app automática, y así quiero conservarlas.
+
+**🚀 Proyectos principales**
+- [dataflow-ai](https://github.com/migueljerico/dataflow-ai) — Preparación, calidad y analítica de datos para Power BI.
+- [github-ai-assistant](https://github.com/migueljerico/github-ai-assistant) — Asistente para interactuar con GitHub en lenguaje natural.
+
+**📊 Datos y BI**
+- [powerbi-dashboard-mercadona](https://github.com/migueljerico/powerbi-dashboard-mercadona)
+- [powerbi-gestion-people](https://github.com/migueljerico/powerbi-gestion-people)
+- [powerbi-dashboard-urban-coffee](https://github.com/migueljerico/powerbi-dashboard-urban-coffee)
+- [powerbi-dashboard-academia-imagine](https://github.com/migueljerico/powerbi-dashboard-academia-imagine)
+- [data-studio-dashboard-urban-coffee](https://github.com/migueljerico/data-studio-dashboard-urban-coffee) — El mismo análisis de Urban Coffee en Google Data Studio.
+
+**🤖 Automatización e IA aplicada**
+- [automatizacion-noticias-make](https://github.com/migueljerico/automatizacion-noticias-make)
+- [zgz-info-chatbot](https://github.com/migueljerico/zgz-info-chatbot)
+- [manual-ia-rgpd-ai-act](https://github.com/migueljerico/manual-ia-rgpd-ai-act)
+- [notebooklm-ia-generativa](https://github.com/migueljerico/notebooklm-ia-generativa)
+- [gamma-presentacion-asistentes-virtuales](https://github.com/migueljerico/gamma-presentacion-asistentes-virtuales)
+- [portal-enlaces-privados-documentation](https://github.com/migueljerico/portal-enlaces-privados-documentation)
+
+**🎓 Aprendizaje PRO-IN-TIC**
+- [Ejercicio_Python_VSCode](https://github.com/migueljerico/Ejercicio_Python_VSCode)
+- [Ejercicio_R_VSCode](https://github.com/migueljerico/Ejercicio_R_VSCode)
+- [Cuaderno_Excel_Avanzado](https://github.com/migueljerico/Cuaderno_Excel_Avanzado)
+- [Calculadora_VBA](https://github.com/migueljerico/Calculadora_VBA)
+- [Ejercicio_Google_Teachable_Machine](https://github.com/migueljerico/Ejercicio_Google_Teachable_Machine)
+- [Dinamica_TensorFlow](https://github.com/migueljerico/Dinamica_TensorFlow)
+- [Ejercicio_Google_Quick_Draw-_TensorFlow_Playground](https://github.com/migueljerico/Ejercicio_Google_Quick_Draw-_TensorFlow_Playground)
+
+**💻 Web y despliegues**
+- [estudio-360-smart-learn-netlify](https://github.com/migueljerico/estudio-360-smart-learn-netlify) — Despliegue en Netlify.
+- [estudio-360-smart-learn-vercel](https://github.com/migueljerico/estudio-360-smart-learn-vercel) — Despliegue en Vercel.
+- [estudio-360-smart-learn-documentation](https://github.com/migueljerico/estudio-360-smart-learn-documentation) — Documentación de Estudio 360.
+- [portfolio-migueljerico-base44](https://github.com/migueljerico/portfolio-migueljerico-base44)
+
+**🎮 Personal / retro**
+- [we6fe-gcn-english](https://github.com/migueljerico/we6fe-gcn-english) — Traducción al inglés de Winning Eleven 6 Final Evolution (GameCube).
+
+**👤 Perfil**
+- [migueljerico](https://github.com/migueljerico/migueljerico) — Este perfil.
+
+---
 
 ### 📊 Estadísticas de mi perfil
 
