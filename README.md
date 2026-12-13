@@ -102,7 +102,7 @@ He seleccionado los proyectos que mejor representan mi evolución y mi enfoque h
 ---
 ### 🗂️ Todos mis repositorios, organizados
 
-Índice completo de mis repositorios por categorías. Las descripciones de cada repo dejan constancia de que fueron documentados con mi app automática, y así quiero conservarlas.
+
 
 **🚀 Proyectos principales**
 - [dataflow-ai](https://github.com/migueljerico/dataflow-ai) — Preparación, calidad y analítica de datos para Power BI.
