@@ -18,7 +18,7 @@ Llevo **15 años liderando equipos y operaciones**, desarrollando experiencia en
 
 **Partiendo de una formación empresarial y sin experiencia previa en programación, durante los últimos meses he desarrollado de forma autodidacta competencias prácticas en programación, IA, automatización, análisis de datos y desarrollo de aplicaciones.**
 
-**He aplicado esa formación en IA y Python a un proyecto de ingeniería inversa:** la traducción completa de un videojuego de GameCube, trabajando con estructuras binarias, texturas comprimidas, desensamblado PowerPC y verificación automatizada de parches. Es el mismo enfoque que uso en datos: entender el formato, automatizar el proceso y comprobar cada resultado.
+**He aplicado esa formación en IA y Python a proyectos de ingeniería inversa:** la traducción completa de un videojuego de GameCube y la de *Captain Tsubasa* (Mega CD / Sega CD), trabajando con estructuras binarias, texturas comprimidas, desensamblado, generación de parches y verificación automatizada. Es el mismo enfoque que uso en datos: entender el formato, automatizar el proceso y comprobar cada resultado.
 
 **Este trabajo nace como hobby personal:** me gustan los juegos retro y disfruto aplicando IA y Python a algo que conozco desde siempre. Es el primero de una línea de **proyectos de traducción de videojuegos** que iré publicando, combinando ingeniería inversa, automatización y modelos de lenguaje.
 
@@ -91,6 +91,7 @@ He seleccionado los proyectos que mejor representan mi evolución y mi enfoque h
 | Categoría | Proyecto | ¿Por qué lo destaco? | Stack Principal |
 | :--- | :--- | :--- | :--- |
 | **🎮 Reverse Engineering & IA** | ⚽ [WE6FE English Translation](https://github.com/migueljerico/we6fe-gcn-english) | Traducción completa al inglés de *Winning Eleven 6 Final Evolution* (GameCube). Ingeniería inversa con Python: parseo de AFS/FST, decodificación de texturas CI4/CI8/CMPR, desensamblado PowerPC con Capstone, análisis de savestates de Dolphin, transliteración de nombres y generación de un parche PPF verificado byte a byte. Nace como **hobby personal** y es el primer proyecto de una línea de traducciones de videojuegos con IA y Python. | Python, NumPy, Pillow, zlib, Capstone, Dolphin, PPF |
+| **🎮 Reverse Engineering & IA** | ⚽ [Captain Tsubasa English Translation](https://github.com/migueljerico/captain-tsubasa-megacd-english) | Traducción completa al inglés de *Captain Tsubasa* (Mega CD / Sega CD, TECMO 1994). Ingeniería inversa del motor Mega CD con Python y 68k: scripting OP08/OP19, fuentes, tilemaps y gráficos, parche xdelta sobre Track 1, handler OP19 deduplicado, EDC/ECC Mode 1 recalculado y verificación offline con mini-intérprete 68k. Publicada en [ROMhacking.net](https://www.romhacking.net/translations/8468/) y [RetroGameTalk](https://retrogametalk.com/threads/sega-cd-captain-tsubasa-english-1-0.83481/). | Python, Pillow, 68k, Mega CD, xdelta, EDC/ECC |
 | **🚀 Data & IA Aplicada** | 🚀 [DataFlow AI](https://github.com/migueljerico/dataflow-ai) · [🌐 Demo](https://dataflow-ai-748914382449.us-central1.run.app) | Plataforma integral de preparación, calidad y analítica de datos empresariales. Transforma datos crudos heterogéneos en datasets limpios y gobernados para Power BI mediante Data Profiling, Data Quality Score (5 dimensiones), motor ETL determinista en Python/pandas, Copiloto IA con guardrails estrictos (Gemini BYOK) y cálculo de KPIs de negocio en tiempo real. | Python, FastAPI, Pandas, React, TypeScript, Gemini, Docker, Cloud Run |
 | **🤖 IA Aplicada** | 🧠 [GitHub AI Assistant](https://github.com/migueljerico/github-ai-assistant) | Mi proyecto más completo. Un asistente para interactuar con GitHub mediante lenguaje natural, integrando diferentes proveedores de LLM, autenticación, APIs, testing, Docker y despliegue en Cloud Run. Representa mi capacidad para utilizar IA como herramienta para construir soluciones funcionales. | React, TypeScript, Node.js, Gemini, Groq, Docker, Cloud Run |
 | **⚙️ Automatización & IA** | 🤖 [Automatización de Noticias](https://github.com/migueljerico/automatizacion-noticias-make) | Pipeline automatizado para recopilar, procesar, traducir y distribuir contenidos mediante IA, APIs y aprobación humana. Un ejemplo de cómo aplicar automatización para reducir tareas manuales y mejorar procesos. | Make.com, APIs, Telegram, Google Sheets, IA |
@@ -140,6 +141,7 @@ He seleccionado los proyectos que mejor representan mi evolución y mi enfoque h
 
 **🎮 Personal / retro**
 - [we6fe-gcn-english](https://github.com/migueljerico/we6fe-gcn-english) — Traducción al inglés de Winning Eleven 6 Final Evolution (GameCube).
+- [captain-tsubasa-megacd-english](https://github.com/migueljerico/captain-tsubasa-megacd-english) — Traducción al inglés de Captain Tsubasa (Mega CD / Sega CD).
 
 **👤 Perfil**
 - [migueljerico](https://github.com/migueljerico/migueljerico) — Este perfil.
